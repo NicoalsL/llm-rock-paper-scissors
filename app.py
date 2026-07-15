@@ -24,6 +24,7 @@ HAND_PADDING_RATIO = 0.35  # marge ajoutee autour de la main detectee
 AVAILABLE_MODELS = {
     "CNN maison": MODELS_DIR / "custom_cnn.keras",
     "MobileNetV2 (transfer learning)": MODELS_DIR / "mobilenetv2_transfer.keras",
+    "MobileNetV2 + dropout renforce (notebook 3)": MODELS_DIR / "mobilenet_dropout_finetune.keras",
 }
 
 BEATS = {"rock": "scissors", "scissors": "paper", "paper": "rock"}
