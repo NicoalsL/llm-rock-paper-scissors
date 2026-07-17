@@ -23,8 +23,7 @@ HAND_PADDING_RATIO = 0.35  # marge ajoutee autour de la main detectee
 
 AVAILABLE_MODELS = {
     "CNN maison": MODELS_DIR / "custom_cnn.keras",
-    "MobileNetV2 (transfer learning)": MODELS_DIR / "mobilenetv2_transfer.keras",
-    "MobileNetV2 + dropout renforce (notebook 3)": MODELS_DIR / "mobilenet_dropout_finetune.keras",
+    "MobileNetV2 (meilleur essai, notebook 3)": MODELS_DIR / "mobilenet_dropout_finetune.keras",
 }
 
 BEATS = {"rock": "scissors", "scissors": "paper", "paper": "rock"}
@@ -216,7 +215,7 @@ st.sidebar.header("Paramètres")
 selected_model_labels = st.sidebar.multiselect(
     "Modèle(s) utilisé(s) (vote d'ensemble si plusieurs)",
     options=list(AVAILABLE_MODELS.keys()),
-    default=["MobileNetV2 (transfer learning)"],
+    default=["MobileNetV2 (meilleur essai, notebook 3)"],
 )
 use_webcam = st.sidebar.checkbox("Utiliser la webcam", value=True)
 duration = st.sidebar.slider("Durée du timer (s)", 2, 10, 5)
